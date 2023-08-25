@@ -1,1 +1,1 @@
-[Return to Table Of Contents](https://github.com/C-Corgi/Marine-Technology-Tracker/wiki#table-of-contents)
+[Return to the Main Page](https://github.com/C-Corgi/Marine-Technology/wiki)
