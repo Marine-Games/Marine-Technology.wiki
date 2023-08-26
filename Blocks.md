@@ -4,10 +4,16 @@ In this tab you can find all the blocks available in the game with their stats, 
 
 <details>
 
-<summary>Template</summary>
+<summary>Block Tab Template</summary>
 
-| ! | ! |
+<details>
+
+<summary>Block Template</summary>
+
+| Stat | Stat |
 | - | - |
-| . | . |
+| Info | Info |
+
+</details>
 
 </details>
