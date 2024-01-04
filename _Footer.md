@@ -1,1 +1,1 @@
-[Return to the Main Page](https://github.com/C-Corgi/Marine-Technology/wiki)
+[Template](https://github.com/C-Corgi/Marine-Technology/wiki)
